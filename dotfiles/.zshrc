@@ -30,6 +30,7 @@ fi
 # =============================================================================
 # PATH Configuration
 # =============================================================================
+
 # Add dotfiles bin directory to PATH
 export PATH="$HOME/.dotfiles/bin:$PATH"
 
@@ -40,6 +41,9 @@ export PATH="$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH"
 if [ -d "$HOME/.docker/bin" ]; then
   export PATH="$HOME/.docker/bin:$PATH"
 fi
+
+# Add homebrew bin directory to PATH
+export PATH="/opt/homebrew/bin:$PATH"
 
 # =============================================================================
 # History Configuration
